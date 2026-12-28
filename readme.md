@@ -46,6 +46,7 @@ The open source Block-Based React rich text editor. Easily add a modern text edi
 - [Velt for BlockNote](https://sample-apps-blocknote-react-crdt-de.vercel.app) - Collaboration layer adding comments, presence, and Yjs-based real-time editing to BlockNote.
 - [blocknote-subscript-superscript](https://github.com/defensestation/blocknote-subscript-superscript) - BlockNote subscript and superscript plugin
 - [op-blocknote-extensions](https://github.com/opf/op-blocknote-extensions) - A collection of extensions for integrating OpenProject with applications using BlockNote, including e.g. rich work package links and work package creation.
+- [blocknote-plandalf](https://github.com/plandalf/blocknote-plandalf) - Buy button, inline checkout and deadline timer blocks for BlockNote.
 
 ## Projects Using BlockNote
 
